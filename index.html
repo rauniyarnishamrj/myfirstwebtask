@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header">
+    <h1>Hello, World!</h1> 
+   <h2>Hello, World!</h2> 
+   <h3>Hello, World!</h3> 
+   <h4>Hello, World!</h4> 
+   <h5>Hello, World!</h5>
+   <p>heloo i am paragraph</p>
+  </div>
+   
+   
+   <!-- <h6>Hello, World!</h6>  -->
+    <!-- <pre><p>this is a preforma     tted text</p></pre> -->
+     <img src="img/1f909353-e837-4da4-8a00-c6fe1d43bd9f1615812587628-Anouk-Blue-Yoke-Design-Cold-Shoulder-Sleeves-Thread-Work-Kur-1.webp" alt="">
+   <br>
+     <a href="http://google.com" target="_blank">google</a>
+    <br>
+    <a href="main.html" target="_blank">main</a>
+      <script src="https://code.jquery.com/jquery-3.7.1.slim.js" integrity="sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=" crossorigin="anonymous"></script>
+      <script>
+        $(document).ready(function(){
+
+          var sure = confirm("Hi, May I know your age?");
+
+          switch(sure){
+            case true:
+              var age = prompt("Please enter your age:");
+              if(age >= 18){
+                alert("You are eligible to vote.");
+                var promptResponse = prompt("Do you want to vote? (yes/no)");
+                if(promptResponse && promptResponse.toLowerCase() === "yes"){
+                  alert("Thank you for choosing to vote!");
+                  var Votername = prompt("Please enter your name:");
+                  alert("Thank you, " + Votername + ", for voting!");
+                  $('body').css('background-color', 'lightgreen');
+                } else if(promptResponse && promptResponse.toLowerCase() === "no"){
+                  alert("Thank you for your response.");
+                } else {
+                  alert("Invalid response. Please enter 'yes' or 'no'.");
+                }
+              } else {
+                alert("You are not eligible to vote.");
+              }
+              break;
+            case false:
+              alert("You cancelled the prompt.");
+              break;
+            default:
+              alert("Unexpected response.");
+          }
+
+        });
+        </script>
+</body>
+</html>
